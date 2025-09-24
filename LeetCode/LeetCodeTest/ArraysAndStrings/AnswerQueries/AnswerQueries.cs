@@ -1,7 +1,18 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.AnswerQueries
 {
+    /// <summary>
+    /// Answers a set of queries about subarrays.
+    /// </summary>
     internal class AnswerQueries
     {
+        /// <summary>
+        /// Given an integer array nums, an array of queries where queries[i] = [x, y], and an integer limit, return a boolean array that represents the answer to each query.
+        /// A query is true if the sum of the subarray from x to y is less than limit, and false otherwise.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="queries">The array of queries.</param>
+        /// <param name="limit">The limit to compare the sum against.</param>
+        /// <returns>A boolean array representing the answers to the queries.</returns>
         internal bool[] AnswerQueriesFn(int[] nums, int[,] queries, int limit)
         {
             var sums = new int[nums.Length];

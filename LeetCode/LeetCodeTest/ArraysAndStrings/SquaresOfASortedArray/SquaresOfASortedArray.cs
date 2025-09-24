@@ -1,5 +1,8 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.SquaresOfASortedArray
 {
+    /// <summary>
+    /// Squares each element of a sorted array and returns the new sorted array.
+    /// </summary>
     internal class SquaresOfASortedArray
     {
         // public int[] SquaresOfASortedArrayFn(int[] nums)
@@ -32,6 +35,11 @@
         //     return nums;
         // }
 
+        /// <summary>
+        /// Squares each element of a sorted array and returns the new sorted array.
+        /// </summary>
+        /// <param name="nums">The sorted input array of integers.</param>
+        /// <returns>A new array containing the squares of the input array, sorted in non-decreasing order.</returns>
         public int[] SquaresOfASortedArrayFn(int[] nums)
         {
             if (nums.Length == 1)

@@ -1,7 +1,16 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.IsSequence
 {
+    /// <summary>
+    /// Checks if a string is a subsequence of another string.
+    /// </summary>
     internal class IsSequence
     {
+        /// <summary>
+        /// Checks if string s is a subsequence of string t.
+        /// </summary>
+        /// <param name="s">The potential subsequence.</param>
+        /// <param name="t">The string to check against.</param>
+        /// <returns>True if s is a subsequence of t, false otherwise.</returns>
         internal bool IsSubsequenceFn(string s, string t)
         {
             if (s.Length == 0) return true;

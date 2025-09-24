@@ -1,7 +1,15 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.LengthOfLongestSubString
 {
+    /// <summary>
+    /// Finds the length of the longest substring of ones.
+    /// </summary>
     internal class LengthOfLongestSubString
     {
+        /// <summary>
+        /// Finds the length of the longest substring of ones in a binary string.
+        /// </summary>
+        /// <param name="input">The input binary string.</param>
+        /// <returns>The length of the longest substring of ones.</returns>
         internal int LengthOfLongestSubStringFn(string input)
         {
             var left = 0;

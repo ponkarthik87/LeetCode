@@ -1,7 +1,16 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.LargestSumOfSubArray
 {
+    /// <summary>
+    /// Finds the largest sum of a subarray of size k.
+    /// </summary>
     internal class LargestSumOfSubArray
     {
+        /// <summary>
+        /// Finds the largest sum of a subarray of size k.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="k">The size of the subarray.</param>
+        /// <returns>The largest sum of a subarray of size k.</returns>
         internal int LargestSumOfSubArrayFn(int[] nums, int k)
         {
             var left = 0;

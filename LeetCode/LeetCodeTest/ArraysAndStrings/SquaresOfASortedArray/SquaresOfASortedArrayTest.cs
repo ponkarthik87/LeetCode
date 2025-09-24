@@ -2,13 +2,21 @@
 
 namespace LeetCodeTest.ArraysAndStrings.SquaresOfASortedArray
 {
+    /// <summary>
+    /// Contains tests for the SquaresOfASortedArray class.
+    /// </summary>
     public class SquaresOfASortedArrayTest
     {
+        /// <summary>
+        /// Tests the SquaresOfASortedArrayFn method.
+        /// </summary>
+        /// <param name="input">The sorted input array of integers.</param>
+        /// <param name="expected">The expected array of squared and sorted integers.</param>
         [Theory]
         [ClassData(typeof(SquaresOfASortedArrayTestData))]
         public void SquaresOfASortedArrayInitialTest(int[] input, int[] expected)
         {
-            SquaresOfASortedArray squaresOfASortedArray = new();
+            var squaresOfASortedArray = new SquaresOfASortedArray();
             var actual = squaresOfASortedArray.SquaresOfASortedArrayFn(input);
             actual.Should().Equal(expected);
         }

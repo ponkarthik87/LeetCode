@@ -1,7 +1,15 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.MinValueToGetPositiveStepByStep
 {
+    /// <summary>
+    /// Solves the "Minimum Value to Get Positive Step by Step Sum" problem.
+    /// </summary>
     internal class MinValueToGetPositiveStepByStep
     {
+        /// <summary>
+        /// Calculates the minimum value to get a positive step-by-step sum.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <returns>The minimum positive start value.</returns>
         internal int MinValueToGetPositiveStepByStepFn(int[] nums)
         {
             var minValue = nums[0];

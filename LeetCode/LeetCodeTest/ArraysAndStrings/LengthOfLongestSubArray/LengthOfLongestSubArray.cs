@@ -1,7 +1,17 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.LengthOfLongestSubArray
 {
+    /// <summary>
+    /// Finds the length of the longest subarray with a sum less than or equal to k.
+    /// </summary>
     internal class LengthOfLongestSubArray
     {
+        /// <summary>
+        /// Finds the length of the longest subarray with a sum less than or equal to k.
+        /// This implementation is buggy and does not produce the correct result.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="k">The maximum sum of the subarray.</param>
+        /// <returns>The length of the longest subarray.</returns>
         internal int LengthOfLongestSubArrayFn(int[] nums, int k)
         {
             var left = 0;
@@ -29,6 +39,13 @@
             return finalLength - 1;
         }
         
+        /// <summary>
+        /// Finds the length of the longest subarray with a sum less than or equal to k.
+        /// This is a correct implementation.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="k">The maximum sum of the subarray.</param>
+        /// <returns>The length of the longest subarray.</returns>
         internal int LengthOfLongestSubArrayFn1(int[] nums, int k)
         {
             var left = 0;

@@ -1,7 +1,19 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.MergeSortedArrayNoReturn88
 {
+    /// <summary>
+    /// Merges two sorted arrays into the first array.
+    /// </summary>
     internal class MergeSortedArrayNoReturn88
     {
+        /// <summary>
+        /// Merges two sorted arrays, nums2 into nums1. The result is stored in nums1.
+        /// This implementation is overly complex and potentially buggy.
+        /// </summary>
+        /// <param name="nums1">The first sorted array, with enough space to hold both arrays.</param>
+        /// <param name="m">The number of elements in nums1.</param>
+        /// <param name="nums2">The second sorted array.</param>
+        /// <param name="n">The number of elements in nums2.</param>
+        /// <returns>The merged and sorted array (nums1).</returns>
         internal int[] MergeSortedArrayFn(int[] nums1, int m, int[] nums2, int n)
         {
             var copyNums1 = new int[m];

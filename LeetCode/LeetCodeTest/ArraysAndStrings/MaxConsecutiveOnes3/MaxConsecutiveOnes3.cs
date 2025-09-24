@@ -1,7 +1,16 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.MaxConsecutiveOnes3
 {
+    /// <summary>
+    /// Solves the "Max Consecutive Ones III" problem.
+    /// </summary>
     internal class MaxConsecutiveOnes3
     {
+        /// <summary>
+        /// Finds the longest subarray with at most k zeros.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="k">The maximum number of zeros allowed.</param>
+        /// <returns>The length of the longest subarray.</returns>
         internal int MaxConsecutiveOnes3Fn(int[] nums, int k)
         {
             var left = 0;

@@ -3,6 +3,9 @@ using BenchmarkDotNet.Order;
 
 namespace LeetCodeTest.ArraysAndStrings.SquaresOfASortedArray
 {
+    /// <summary>
+    /// Benchmarks for the SquaresOfASortedArray class.
+    /// </summary>
     [MemoryDiagnoser]
     [Orderer(SummaryOrderPolicy.FastestToSlowest)]
     [RankColumn]
@@ -11,6 +14,9 @@ namespace LeetCodeTest.ArraysAndStrings.SquaresOfASortedArray
         private static readonly int[] Input = { -4,-1,0,3,10 };
         private static readonly SquaresOfASortedArray SquaresOfASortedArray = new();
 
+        /// <summary>
+        /// Benchmarks the SquaresOfASortedArrayFn method.
+        /// </summary>
         [Benchmark]
         public void SquaresOfASortedArrayFn()
         {

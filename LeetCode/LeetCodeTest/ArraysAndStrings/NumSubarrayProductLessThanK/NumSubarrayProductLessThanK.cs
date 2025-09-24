@@ -1,7 +1,17 @@
 ﻿namespace LeetCodeTest.ArraysAndStrings.NumSubarrayProductLessThanK
 {
+    /// <summary>
+    /// Finds the number of subarrays where the product of all elements is less than k.
+    /// </summary>
     internal class NumSubarrayProductLessThanK
     {
+        /// <summary>
+        /// Finds the number of subarrays where the product of all elements is less than k.
+        /// This implementation is buggy and does not produce the correct result.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="k">The value to compare the product against.</param>
+        /// <returns>The number of subarrays.</returns>
         internal int NumSubarrayProductLessThanKFn(int[] nums, int k)
         {
             var left = 0;
@@ -34,6 +44,13 @@
             return length;
         }
 
+        /// <summary>
+        /// Finds the number of subarrays where the product of all elements is less than k.
+        /// This is a correct implementation.
+        /// </summary>
+        /// <param name="nums">The input array of integers.</param>
+        /// <param name="k">The value to compare the product against.</param>
+        /// <returns>The number of subarrays.</returns>
         internal int NumSubarrayProductLessThanKFn1(int[] nums, int k)
         {
             if (k <= 1)
